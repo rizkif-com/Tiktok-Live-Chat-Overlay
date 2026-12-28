@@ -10,9 +10,13 @@
 
 Created by **Rizki Fadhillah**
 
+English fork: **[zxhiend/Tiktok-Live-Chat-Overlay-English](https://github.com/zxhiend/Tiktok-Live-Chat-Overlay-English)**
+
 </div>
 
 ---
+
+> **This is an English fork.** This repository is a fork of [`rizkif-com/Tiktok-Live-Chat-Overlay`](https://github.com/rizkif-com/Tiktok-Live-Chat-Overlay) that adds English language support. The overlay interface, notifications, error messages, and this README have been translated from Indonesian to English. The original app and all credit belong to **Rizki Fadhillah**.
 
 ## About the app
 
@@ -22,6 +26,7 @@ The app can connect multiple TikTok, YouTube, and Twitch sources at the same tim
 
 ## ✨ Features
 
+- 🌐 English interface, notifications, error messages, and documentation (added by this fork)
 - 💬 Combines several LIVE chats in real time
 - 🎵 Supports TikTok LIVE
 - ▶️ Supports YouTube Live without an API key
@@ -87,8 +92,8 @@ The EXE is portable, so no installation is needed.
 ### Installation
 
 ```powershell
-git clone https://github.com/rizkif-com/Tiktok-Live-Chat-Overlay.git
-cd tiktok-live-overlay
+git clone https://github.com/zxhiend/Tiktok-Live-Chat-Overlay-English.git
+cd Tiktok-Live-Chat-Overlay-English
 npm install
 npm start
 ```
@@ -217,6 +222,19 @@ Contributions are very welcome. You can:
 4. Open a Pull Request with a clear description.
 
 For bug reports, include the app version, Windows version, the error message, and steps to reproduce the issue.
+
+## 🍴 Fork notes
+
+This fork keeps the upstream behavior and code unchanged apart from language support:
+
+- UI labels, tooltips, placeholders, and status messages are in English (`src/index.html`, `src/renderer.js`).
+- Error messages, connection notices, and console output are in English (`src/main.js`, `src/lite-server.js`).
+- Numbers use the `en-US` locale, so compact counts render as `12.3K` rather than Indonesian formatting.
+- The HTML document language is set to `en`.
+- This README is fully translated, and `package.json` has an English description.
+- Script names such as `Jalankan.cmd` keep their original names, and internal platform keys (`tiktok`, `youtube`, `twitch`) are unchanged.
+
+Upstream repository: [`rizkif-com/Tiktok-Live-Chat-Overlay`](https://github.com/rizkif-com/Tiktok-Live-Chat-Overlay)
 
 ## 👤 Author
 
