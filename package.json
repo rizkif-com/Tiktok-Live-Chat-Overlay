@@ -1,7 +1,7 @@
 {
   "name": "multi-live-chat-overlay",
   "version": "3.2.3",
-  "description": "Overlay multi-stream untuk TikTok LIVE, YouTube Live, dan Twitch Chat.",
+  "description": "Multi-stream overlay for TikTok LIVE, YouTube Live, and Twitch Chat.",
   "author": "Rizki Fadhillah",
   "private": true,
   "type": "module",

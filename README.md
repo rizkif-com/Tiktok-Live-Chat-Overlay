@@ -2,89 +2,89 @@
 
 # 🎬 Multi Live Chat Overlay
 
-**Gabungkan chat TikTok LIVE, YouTube Live, dan Twitch dalam satu overlay transparan.**
+**Combine TikTok LIVE, YouTube Live, and Twitch chat in one transparent overlay.**
 
 ![Version](https://img.shields.io/badge/version-3.2.3-fe2c55?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D4?style=for-the-badge&logo=windows)
 ![Electron](https://img.shields.io/badge/Electron-44-47848F?style=for-the-badge&logo=electron)
 
-Dibuat oleh **Rizki Fadhillah**
+Created by **Rizki Fadhillah**
 
 </div>
 
 ---
 
-## Tentang aplikasi
+## About the app
 
-Multi Live Chat Overlay membantu streamer membaca beberapa chat sekaligus tanpa berpindah jendela. Overlay dapat ditempatkan di atas game, OBS, browser, atau aplikasi lain dan ukurannya bisa disesuaikan.
+Multi Live Chat Overlay helps streamers read several chats at once without switching windows. The overlay can be placed on top of a game, OBS, a browser, or other apps, and its size can be adjusted.
 
-Aplikasi dapat menghubungkan beberapa sumber TikTok, YouTube, dan Twitch secara bersamaan. Setiap pesan memiliki badge platform agar mudah dibedakan.
+The app can connect multiple TikTok, YouTube, and Twitch sources at the same time. Every message carries a platform badge so they are easy to tell apart.
 
-## ✨ Fitur
+## ✨ Features
 
-- 💬 Menggabungkan beberapa chat LIVE secara real-time
-- 🎵 Mendukung TikTok LIVE
-- ▶️ Mendukung YouTube Live tanpa API key
-- 🟣 Mendukung Twitch Chat tanpa login
-- 🔀 Mendukung banyak stream sekaligus
-- 🏷️ Badge platform pada setiap pesan
-- 📊 Statistik viewer dipisahkan untuk setiap stream/platform
-- 📱 Android companion melalui Wi-Fi lokal dengan token akses
-- 🐧 Paket Linux x64 portabel (`tar.gz`)
-- 🎮 Prototipe Xbox Game Bar Widget untuk overlay yang dapat dipin di atas game
-- 😄 Menampilkan emoji dan emote bergambar dari YouTube/TikTok
-- 🖼️ Menampilkan YouTube Super Sticker
-- 👁️ Menampilkan jumlah penonton aktif saat ini
-- 🏆 Menampilkan top viewers dari snapshot TikTok
-- ❤️ Menampilkan total like
-- 🎁 Notifikasi gift dan jumlah combo
-- 🔗 Notifikasi saat LIVE dibagikan
-- ➕ Notifikasi saat seseorang mengikuti host
-- 👋 Ticker user yang baru bergabung tanpa memenuhi daftar chat
-- 📌 Mode selalu di atas aplikasi lain
-- 🪟 Overlay transparan dengan opasitas yang bisa diatur
-- 🖱️ Mode klik-tembus untuk penggunaan di atas game
-- 📐 Ukuran jendela kecil, sedang, besar, dan resize manual
-- 🔤 Ukuran teks dapat disesuaikan
-- 🪶 Mode Lite tanpa Chromium dengan penggunaan RAM idle di bawah 100 MB
+- 💬 Combines several LIVE chats in real time
+- 🎵 Supports TikTok LIVE
+- ▶️ Supports YouTube Live without an API key
+- 🟣 Supports Twitch Chat without logging in
+- 🔀 Supports many streams at once
+- 🏷️ Platform badge on every message
+- 📊 Viewer stats separated for each stream/platform
+- 📱 Android companion over local Wi-Fi with an access token
+- 🐧 Portable Linux x64 package (`tar.gz`)
+- 🎮 Xbox Game Bar Widget prototype for an overlay that can be pinned above games
+- 😄 Shows emoji and image emotes from YouTube/TikTok
+- 🖼️ Shows YouTube Super Stickers
+- 👁️ Shows the current active viewer count
+- 🏆 Shows top viewers from the TikTok snapshot
+- ❤️ Shows total likes
+- 🎁 Gift notifications and combo count
+- 🔗 Notification when the LIVE is shared
+- ➕ Notification when someone follows the host
+- 👋 Ticker for newly joined users without flooding the chat list
+- 📌 Always-on-top mode above other apps
+- 🪟 Transparent overlay with adjustable opacity
+- 🖱️ Click-through mode for use over games
+- 📐 Small, medium, and large window sizes, plus manual resize
+- 🔤 Adjustable text size
+- 🪶 Lite mode without Chromium, with idle RAM usage under 100 MB
 
-## 📸 Tampilan
+## 📸 Preview
 
 ![TikTok Live Overlay](docs/Screenshot.png)
 
-## 🚀 Cara paling mudah
+## 🚀 Easiest way
 
-1. Buka folder `dist`.
-2. Jalankan **Multi Live Chat Overlay 3.2.3.exe**.
-3. Pilih TikTok, YouTube, atau Twitch.
-4. Masukkan username, channel, video ID, channel ID, atau URL sesuai platform.
-5. Klik **Tambah**. Ulangi langkah ini untuk menampilkan beberapa chat sekaligus.
+1. Open the `dist` folder.
+2. Run **Multi Live Chat Overlay 3.2.3.exe**.
+3. Choose TikTok, YouTube, or Twitch.
+4. Enter the username, channel, video ID, channel ID, or URL for that platform.
+5. Click **Add**. Repeat this step to show several chats at once.
 
-EXE bersifat portable sehingga tidak membutuhkan proses instalasi.
+The EXE is portable, so no installation is needed.
 
-## 🎮 Kontrol overlay
+## 🎮 Overlay controls
 
-| Kontrol | Fungsi |
+| Control | Function |
 |---|---|
-| Tarik title bar | Memindahkan overlay |
-| Tarik tepi jendela | Mengubah ukuran secara manual |
-| Preset Kecil / Sedang / Besar | Mengubah ukuran dengan cepat |
-| Selalu di atas | Menjaga overlay di atas aplikasi lain |
-| Klik tembus | Membuat klik diteruskan ke aplikasi di belakangnya |
-| `Ctrl` + `Shift` + `X` | Mengaktifkan atau mematikan klik-tembus dari aplikasi mana pun |
-| `Ctrl` + `Shift` + `O` | Memunculkan dan memperkuat always-on-top overlay |
+| Drag the title bar | Moves the overlay |
+| Drag a window edge | Resizes manually |
+| Small / Medium / Large presets | Resize quickly |
+| Always on top | Keeps the overlay above other apps |
+| Click-through | Lets clicks pass through to the app behind it |
+| `Ctrl` + `Shift` + `X` | Turns click-through on or off from any app |
+| `Ctrl` + `Shift` + `O` | Brings back and reinforces the always-on-top overlay |
 
-> **Penting:** Jika overlay tidak bisa diklik karena mode klik-tembus aktif, tekan **Ctrl + Shift + X** untuk mengembalikannya.
+> **Important:** If the overlay cannot be clicked because click-through mode is active, press **Ctrl + Shift + X** to bring it back.
 
-## 🛠️ Menjalankan dari source code
+## 🛠️ Running from source code
 
-### Persyaratan
+### Requirements
 
-- Windows 10 atau Windows 11
-- [Node.js](https://nodejs.org/) versi 20 atau lebih baru
+- Windows 10 or Windows 11
+- [Node.js](https://nodejs.org/) version 20 or newer
 - npm
 
-### Instalasi
+### Installation
 
 ```powershell
 git clone https://github.com/rizkif-com/Tiktok-Live-Chat-Overlay.git
@@ -93,34 +93,34 @@ npm install
 npm start
 ```
 
-Di Windows, kamu juga bisa menjalankan `Jalankan.cmd`. Script tersebut akan memasang dependensi secara otomatis jika folder `node_modules` belum tersedia.
+On Windows you can also run `Jalankan.cmd`. That script installs the dependencies automatically when the `node_modules` folder is not available yet.
 
-### Mode Lite (RAM di bawah 100 MB)
+### Lite mode (RAM below 100 MB)
 
-Mode desktop penuh memakai Electron/Chromium sehingga beberapa proses bawaannya tetap memerlukan sekitar 300 MB RAM. Untuk komputer dengan RAM terbatas, jalankan konektor tanpa jendela Electron:
+Full desktop mode uses Electron/Chromium, so several of its built-in processes still need around 300 MB of RAM. For computers with limited RAM, run the connector without an Electron window:
 
 ```powershell
 npm run start:lite -- --tiktok username --youtube "https://youtube.com/live/VIDEO_ID" --twitch channel
 ```
 
-Semua parameter bersifat opsional dan dapat digabung untuk beberapa platform. Setelah aktif, terminal menampilkan link companion yang dapat dibuka di browser Android atau dipakai oleh Xbox Game Bar Widget. Pengujian idle pada Windows menggunakan sekitar **76 MB RSS**; penggunaan aktual dapat bertambah sesuai jumlah koneksi, chat, dan gambar.
+All parameters are optional and can be combined for several platforms. Once it is running, the terminal prints a companion link that can be opened in an Android browser or used by the Xbox Game Bar Widget. Idle testing on Windows used about **76 MB RSS**; real usage grows with the number of connections, chats, and images.
 
-Contoh satu sumber:
+Example with a single source:
 
 ```powershell
 npm run start:lite -- --twitch rizkif
 ```
 
-Di Windows, perintah yang sama juga dapat diteruskan melalui `Jalankan Lite.cmd`. Tekan `Ctrl+C` untuk menghentikan service.
+On Windows the same arguments can also be passed through `Jalankan Lite.cmd`. Press `Ctrl+C` to stop the service.
 
-## 📦 Membuat EXE portable
+## 📦 Building the portable EXE
 
 ```powershell
 npm install
 npm run pack
 ```
 
-Hasil build tersedia di:
+The build output is available at:
 
 ```text
 dist/Multi Live Chat Overlay 3.2.3.exe
@@ -132,97 +132,97 @@ dist/Multi Live Chat Overlay 3.2.3.exe
 npm run pack:linux
 ```
 
-Ekstrak `dist/multi-live-chat-overlay-3.1.1.tar.gz`, lalu jalankan executable `multi-live-chat-overlay`.
+Extract `dist/multi-live-chat-overlay-3.1.1.tar.gz`, then run the `multi-live-chat-overlay` executable.
 
 ### Android companion
 
-APK siap pasang tersedia di `dist/Multi Live Chat Android 1.0.0.apk` dan source Android berada di folder `android-app`.
+A ready-to-install APK is available at `dist/Multi Live Chat Android 1.0.0.apk`, and the Android source lives in the `android-app` folder.
 
-1. Pasang APK pada ponsel Android 7.0 atau lebih baru.
-2. Jalankan aplikasi desktop atau mode Lite pada PC dan hubungkan sumber LIVE.
-3. Buka **Pengaturan overlay**, lalu salin link **Android companion**.
-4. Pastikan ponsel dan PC menggunakan jaringan Wi-Fi yang sama.
-5. Buka aplikasi Android, tempel link, lalu tekan **Hubungkan**.
+1. Install the APK on an Android 7.0 or newer phone.
+2. Run the desktop app or Lite mode on the PC and connect the LIVE sources.
+3. Open **Overlay settings**, then copy the **Android companion** link.
+4. Make sure the phone and the PC are on the same Wi-Fi network.
+5. Open the Android app, paste the link, then tap **Connect**.
 
-Tekan tombol ⚙ di pojok kanan atas aplikasi Android untuk mengganti link PC. Link disimpan pada perangkat dan otomatis dibuka ketika aplikasi dijalankan kembali.
+Tap the ⚙ button in the top-right corner of the Android app to change the PC link. The link is stored on the device and opened automatically the next time the app starts.
 
-Android companion menerima chat, statistik, emoji, dan sticker dari service desktop. Aplikasi desktop harus tetap berjalan karena library konektor TikTok/YouTube/Twitch berbasis Node.js tidak dapat berjalan langsung di APK Android.
+The Android companion receives chat, stats, emoji, and stickers from the desktop service. The desktop app must stay running, because the Node.js-based TikTok/YouTube/Twitch connector libraries cannot run directly inside an Android APK.
 
 ### Xbox Game Bar Widget
 
-Source widget tersedia di folder `gamebar-widget`. Build dan deploy melalui Visual Studio dengan workload **Universal Windows Platform development**, lalu tekan `Win + G`, pilih **Multi Live Chat**, tempel link companion, dan pin widget.
+The widget source is in the `gamebar-widget` folder. Build and deploy it through Visual Studio with the **Universal Windows Platform development** workload, then press `Win + G`, choose **Multi Live Chat**, paste the companion link, and pin the widget.
 
-Widget Game Bar adalah solusi yang direkomendasikan untuk tampil di atas game fullscreen. Dukungan true exclusive fullscreen tetap bergantung pada izin overlay dari game dan anti-cheat yang digunakan.
+The Game Bar widget is the recommended solution for appearing above fullscreen games. True exclusive fullscreen support still depends on overlay permissions from the game and the anti-cheat in use.
 
-## 📁 Struktur proyek
+## 📁 Project structure
 
 ```text
 tiktok-live-overlay/
 ├── src/
-│   ├── main.js         # Window Electron dan koneksi TikTok LIVE
-│   ├── preload.cjs     # Jembatan IPC yang aman
-│   ├── renderer.js     # Logika antarmuka overlay
-│   ├── index.html      # Struktur tampilan
-│   ├── styles.css      # Tampilan utama
-│   └── controls.css    # Pengaturan dan kontrol ukuran
-├── android-app/        # Source aplikasi Android native
-├── Jalankan.cmd        # Menjalankan aplikasi desktop di Windows
-├── Jalankan Lite.cmd   # Menjalankan service hemat RAM
+│   ├── main.js         # Electron window and TikTok LIVE connection
+│   ├── preload.cjs     # Secure IPC bridge
+│   ├── renderer.js     # Overlay user-interface logic
+│   ├── index.html      # View structure
+│   ├── styles.css      # Main styling
+│   └── controls.css    # Settings and size controls
+├── android-app/        # Native Android app source
+├── Jalankan.cmd        # Runs the desktop app on Windows
+├── Jalankan Lite.cmd   # Runs the low-RAM service
 ├── package.json
 └── README.md
 ```
 
-## ❓ Pemecahan masalah
+## ❓ Troubleshooting
 
-### Komentar tidak muncul
+### Comments do not appear
 
-- Pastikan username sudah benar.
-- Pastikan akun sedang LIVE.
-- LIVE harus dapat diakses secara publik.
-- Tunggu beberapa detik setelah status berubah menjadi terhubung.
-- Putuskan koneksi lalu hubungkan kembali jika jaringan sempat terputus.
+- Make sure the username is correct.
+- Make sure the account is LIVE.
+- The LIVE must be publicly accessible.
+- Wait a few seconds after the status changes to connected.
+- Disconnect and reconnect if the network dropped.
 
-### Jumlah penonton masih `—`
+### Viewer count still shows `—`
 
-Angka penonton diperbarui ketika TikTok mengirim event statistik `ROOM_USER`. Snapshot pertama dapat membutuhkan beberapa detik setelah koneksi berhasil.
+The viewer count is updated when TikTok sends the `ROOM_USER` stats event. The first snapshot can take a few seconds after the connection succeeds.
 
-### Overlay tidak bisa diklik
+### The overlay cannot be clicked
 
-Mode klik-tembus sedang aktif. Tekan `Ctrl + Shift + X` untuk mematikannya.
+Click-through mode is active. Press `Ctrl + Shift + X` to turn it off.
 
-### Windows menampilkan peringatan keamanan
+### Windows shows a security warning
 
-Build lokal mungkin belum memiliki sertifikat code-signing publik. Periksa source code dan build sendiri apabila kamu ingin memastikan isi aplikasinya.
+Local builds may not have a public code-signing certificate. Review the source code and build it yourself if you want to be sure what the app contains.
 
-## ⚠️ Catatan dan disclaimer
+## ⚠️ Notes and disclaimer
 
-Proyek ini menggunakan [`tiktok-live-connector`](https://www.npmjs.com/package/tiktok-live-connector), sebuah library tidak resmi yang membaca event webcast TikTok LIVE publik.
+This project uses [`tiktok-live-connector`](https://www.npmjs.com/package/tiktok-live-connector), an unofficial library that reads public TikTok LIVE webcast events.
 
-Proyek ini:
+This project:
 
-- tidak berafiliasi, disponsori, atau didukung oleh TikTok maupun ByteDance;
-- tidak meminta password TikTok;
-- hanya ditujukan untuk membaca aktivitas LIVE yang dapat diakses publik;
-- dapat berhenti bekerja apabila TikTok mengubah endpoint, format event, atau kebijakan aksesnya.
+- is not affiliated with, sponsored by, or endorsed by TikTok or ByteDance;
+- does not ask for a TikTok password;
+- is only intended to read LIVE activity that is publicly accessible;
+- may stop working if TikTok changes its endpoints, event format, or access policy.
 
-Gunakan aplikasi secara bertanggung jawab dan patuhi ketentuan platform yang berlaku.
+Use the app responsibly and follow the terms of service of the platforms involved.
 
-## 🤝 Kontribusi
+## 🤝 Contributing
 
-Kontribusi sangat terbuka. Kamu dapat:
+Contributions are very welcome. You can:
 
-1. Fork repository ini.
-2. Buat branch fitur baru.
-3. Commit perubahanmu.
-4. Buka Pull Request dengan penjelasan yang jelas.
+1. Fork this repository.
+2. Create a new feature branch.
+3. Commit your changes.
+4. Open a Pull Request with a clear description.
 
-Untuk laporan bug, sertakan versi aplikasi, versi Windows, pesan error, dan langkah untuk mereproduksi masalah.
+For bug reports, include the app version, Windows version, the error message, and steps to reproduce the issue.
 
 ## 👤 Author
 
 **Rizki Fadhillah**
 
-Jika proyek ini membantu, jangan lupa beri ⭐ pada repository.
+If this project helps you, please give the repository a ⭐.
 
 ---
 

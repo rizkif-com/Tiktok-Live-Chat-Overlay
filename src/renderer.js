@@ -4,7 +4,7 @@ let startedAt = 0;
 let timer;
 let activeSources = [];
 
-const format = value => new Intl.NumberFormat('id-ID', { notation: value >= 10000 ? 'compact' : 'standard', maximumFractionDigits: 1 }).format(value || 0);
+const format = value => new Intl.NumberFormat('en-US', { notation: value >= 10000 ? 'compact' : 'standard', maximumFractionDigits: 1 }).format(value || 0);
 const platformName = { tiktok: 'TikTok', youtube: 'YouTube', twitch: 'Twitch' };
 
 function avatar(data, url = data.avatar) {
@@ -56,11 +56,11 @@ function renderPlatformStats() {
     const card = document.createElement('div'); card.className = `stat-card ${source.platform}`; card.dataset.sourceId = source.id;
     const title = document.createElement('strong'); title.textContent = `${platformName[source.platform]} · ${source.label}`;
     const values = document.createElement('div'); values.className = 'stat-values';
-    const viewers = document.createElement('span'); viewers.title = 'Penonton aktif saat ini'; viewers.append('👁 ');
+    const viewers = document.createElement('span'); viewers.title = 'Current active viewers'; viewers.append('👁 ');
     const viewerValue = document.createElement('b'); viewerValue.textContent = Number.isFinite(source.stats?.viewers) ? format(source.stats.viewers) : '—'; viewers.append(viewerValue);
     values.append(viewers);
     if (source.platform === 'tiktok' || source.platform === 'youtube') {
-      const likes = document.createElement('span'); likes.title = 'Total like'; likes.append('♥ ');
+      const likes = document.createElement('span'); likes.title = 'Total likes'; likes.append('♥ ');
       const likeValue = document.createElement('b'); likeValue.textContent = Number.isFinite(source.stats?.likes) ? format(source.stats.likes) : '—'; likes.append(likeValue); values.append(likes);
     }
     card.append(title, values); return card;
@@ -78,7 +78,7 @@ function addChat(data) {
   const strong = document.createElement('b'); strong.textContent = data.nickname;
   const handle = document.createElement('span'); handle.textContent = data.username ? `@${data.username}` : '';
   name.append(strong, handle); body.append(name, richText(data.parts, data.comment)); item.append(avatar(data), body, badge(data.platform));
-  $('#feed').append(item); total += 1; $('#count').textContent = `${total} komentar`; trimFeed();
+  $('#feed').append(item); total += 1; $('#count').textContent = `${total} comments`; trimFeed();
 }
 
 function addActivity(data) {
@@ -88,13 +88,13 @@ function addActivity(data) {
   const body = document.createElement('div'); body.className = 'body';
   const text = document.createElement('p'); text.className = 'text';
   const messages = {
-    gift: `${data.nickname} mengirim ${data.giftName} ×${data.amount}`,
-    share: `${data.nickname} membagikan LIVE`,
-    follow: `${data.nickname} mulai mengikuti host`,
-    superchat: `${data.nickname} mengirim Super Chat ${data.amountText}`,
-    membership: `${data.nickname} menjadi member`,
-    cheer: `${data.nickname} mengirim ${data.amountText}${data.comment ? ` — ${data.comment}` : ''}`,
-    subscription: `${data.nickname} berlangganan channel`
+    gift: `${data.nickname} sent ${data.giftName} ×${data.amount}`,
+    share: `${data.nickname} shared the LIVE`,
+    follow: `${data.nickname} started following the host`,
+    superchat: `${data.nickname} sent a Super Chat ${data.amountText}`,
+    membership: `${data.nickname} became a member`,
+    cheer: `${data.nickname} sent ${data.amountText}${data.comment ? ` — ${data.comment}` : ''}`,
+    subscription: `${data.nickname} subscribed to the channel`
   };
   text.textContent = messages[data.type] || `${data.nickname}: ${data.comment || data.type}`;
   body.append(text);
@@ -107,7 +107,7 @@ function addActivity(data) {
 }
 
 $('#platform').addEventListener('change', event => {
-  const hints = { tiktok: 'Username atau URL TikTok LIVE', youtube: 'URL LIVE, video ID, atau channel ID', twitch: 'Nama channel atau URL Twitch' };
+  const hints = { tiktok: 'TikTok LIVE username or URL', youtube: 'LIVE URL, video ID, or channel ID', twitch: 'Twitch channel name or URL' };
   $('#target').placeholder = hints[event.target.value];
 });
 
@@ -125,12 +125,12 @@ window.overlay.onSources(sources => {
   container.replaceChildren(...sources.map(source => {
     const pill = document.createElement('div'); pill.className = `source-pill ${source.platform}`;
     const text = document.createElement('span'); text.textContent = `${platformName[source.platform]} · ${source.label}`;
-    const close = document.createElement('button'); close.textContent = '×'; close.title = 'Putuskan sumber'; close.onclick = () => window.overlay.disconnect(source.id);
+    const close = document.createElement('button'); close.textContent = '×'; close.title = 'Disconnect source'; close.onclick = () => window.overlay.disconnect(source.id);
     pill.append(text, close); return pill;
   }));
   const active = sources.length > 0;
   const status = $('#status'); status.className = `status ${active ? 'connected' : 'idle'}`;
-  status.querySelector('span').textContent = active ? `${sources.length} stream aktif` : 'Belum ada stream';
+  status.querySelector('span').textContent = active ? `${sources.length} active streams` : 'No streams yet';
   $('#disconnect-all').hidden = !active;
   if (!active) { startedAt = 0; $('#top').hidden = true; }
   renderPlatformStats();
@@ -164,7 +164,7 @@ $('#setup-toggle').onclick = () => $('#setup').classList.toggle('collapsed');
 async function showMobileInfo(info) { if (info?.url) $('#mobile-url').textContent = info.url; }
 window.overlay.getMobileInfo().then(showMobileInfo);
 window.overlay.onMobileInfo(showMobileInfo);
-$('#copy-mobile-url').onclick = async () => { try { await navigator.clipboard.writeText($('#mobile-url').textContent); $('#copy-mobile-url').textContent = 'Disalin'; setTimeout(() => $('#copy-mobile-url').textContent = 'Salin link', 1200); } catch {} };
+$('#copy-mobile-url').onclick = async () => { try { await navigator.clipboard.writeText($('#mobile-url').textContent); $('#copy-mobile-url').textContent = 'Copied'; setTimeout(() => $('#copy-mobile-url').textContent = 'Copy link', 1200); } catch {} };
 $('#settings-close').onclick = () => $('#settings').hidden = true;
 $('#font').oninput = event => document.documentElement.style.setProperty('--size', `${event.target.value}px`);
 $('#opacity').oninput = event => document.documentElement.style.setProperty('--opacity', event.target.value / 100);
